@@ -1,0 +1,7 @@
+{
+  "tasas": [
+    { "id": 1, "descripcion": "Plazo fijo clásico", "valor": 10 },
+    { "id": 2, "descripcion": "Plazo fijo UVA", "valor": 7 },
+    { "id": 3, "descripcion": "Inversión Cripto", "valor": 15 }
+  ]
+}
